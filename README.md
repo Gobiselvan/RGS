@@ -4,7 +4,7 @@
 
 <br />
 
-# Gobiselvan R 💫
+# Gobiselvan R
 
 ### IT Operations & Asset Management Professional
 
