@@ -4,9 +4,15 @@
 
 <br />
 
-**IT Asset Management & System Engineer · IT Operations Professional · Vendor & Project Management**
+# Gobiselvan R 💫
 
-📍 **Bengaluru, India** &nbsp; | &nbsp; 💼 **4+ years of experience** &nbsp; | &nbsp; ✉️ **Open to professional connections**
+### IT Operations & Asset Management Professional
+
+System Engineering · Infrastructure · Identity & Access · Vendor Management
+
+![Experience](https://img.shields.io/badge/Experience-4%2B_years-0ea5e9?style=for-the-badge)
+![Location](https://img.shields.io/badge/Bengaluru-India-10b981?style=for-the-badge)
+![Open to connect](https://img.shields.io/badge/Open_to-Professional_connections-f59e0b?style=for-the-badge)
 
 <br />
 
@@ -18,7 +24,7 @@
 
 ---
 
-## 👨‍💻 A little about me
+## 👨‍💻 About me
 
 I'm an **IT operations and asset management professional** with **4+ years of experience** supporting people, systems, and business-critical technology.
 
@@ -26,16 +32,21 @@ My work spans **IT infrastructure, system administration, end-user support, asse
 
 > **My approach:** Reliable infrastructure. Secure access. Smarter operations.
 
-## ✨ What I bring to the table
+## ✨ What I do
 
-| Focus | How I contribute |
-| :--- | :--- |
-| 🖥️ **IT Operations & Support** | End-user support, onboarding/offboarding, incident resolution, IT service delivery, and troubleshooting |
-| 📦 **IT Asset & License Management** | Procurement coordination, inventory controls, asset lifecycle tracking, renewals, utilization, and compliance |
-| 🌐 **Infrastructure & Systems** | Network connectivity, endpoint administration, cloud productivity tools, Wi-Fi, VPN, firewall planning, and infrastructure upgrades |
-| 🔐 **Security & Governance** | Identity and access management, multi-factor authentication, security controls, policy improvements, and audit readiness |
-| 🤝 **Vendors & Projects** | Stakeholder coordination, supplier relationships, service-level follow-ups, IT deployments, and cost optimization |
-| ⚙️ **Automation & Improvement** | Reporting, process standardization, operational efficiency, and practical automation |
+| 🖥️ Operations & Support | 📦 Assets & Licenses | 🌐 Infrastructure |
+| :--- | :--- | :--- |
+| End-user support, onboarding/offboarding, incident resolution, IT service delivery, and troubleshooting | Procurement coordination, inventory controls, asset lifecycle tracking, renewals, utilization, and compliance | Network connectivity, endpoint administration, cloud productivity tools, Wi-Fi, VPN, firewall planning, and infrastructure upgrades |
+
+| 🔐 Security & Governance | 🤝 Vendors & Projects | ⚙️ Automation & Improvement |
+| :--- | :--- | :--- |
+| Identity and access management, multi-factor authentication, security controls, policy improvements, and audit readiness | Stakeholder coordination, supplier relationships, service-level follow-ups, IT deployments, and cost optimization | Reporting, process standardization, operational efficiency, and practical automation |
+
+## 🚀 Featured work
+
+### [GWS-Admin-Hub](https://github.com/Gobiselvan/GWS-Admin-Hub)
+
+Google Workspace Admin Hub — IT automation for user provisioning, scheduled account suspension, reactivation, and centralized administration, built with Google Apps Script.
 
 ## 💼 Professional journey
 
@@ -57,12 +68,13 @@ My work spans **IT infrastructure, system administration, end-user support, asse
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-2C3E50?style=flat-square&logo=powershell&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-334155?style=flat-square)
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-34A853?style=flat-square&logo=google&logoColor=white)
 ![ITAM / ITSM](https://img.shields.io/badge/ITAM%20%2F%20ITSM-0F766E?style=flat-square)
 ![Networking & Security](https://img.shields.io/badge/Networking%20%26%20Security-164E63?style=flat-square)
 
 </div>
 
-## 🎓 Learning & credentials
+## 🎓 Learning & development
 
 - **Claude 101** — AI Fundamentals & Productivity
 - **Google Cloud Platform** — Fundamentals
